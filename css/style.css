@@ -1,6 +1,6 @@
 /* ====================================================
-   BAHLER WORKS LLC
-   Light Mode — Navy #1D3461 · Warm Whites · Light Footer
+   COAST TO COAST MARINE
+   Light Mode — Navy #0D3B66 · Ocean Teal · Warm Whites
    ==================================================== */
 
 /* ---------- CUSTOM PROPERTIES ---------- */
@@ -12,11 +12,11 @@
   --bg-dark:    #111111;   /* footer / hero overlay */
   --bg-dark2:   #1A1A1A;
 
-  /* Brand — Bahler Copper Brown */
-  --red:        #8B5426;
-  --red-hover:  #7A4720;
-  --red-light:  #A8672E;
-  --red-tint:   #FAF2E8;   /* very light warm tint */
+  /* Brand — Coast To Coast Marine */
+  --red:        #0D3B66;
+  --red-hover:  #0A2F52;
+  --red-light:  #1B6B93;
+  --red-tint:   #E8F4FA;
 
   /* Text */
   --text:       #1A1A1A;
@@ -202,21 +202,19 @@ input, select, textarea { font-family: inherit; }
   display: flex; align-items: center; justify-content: space-between;
   height: 100%; gap: 2rem;
 }
-.nav-logo-img {
-  height: 56px; width: 56px; object-fit: contain; flex-shrink: 0;
-}
-
-/* Logo image in navbar */
+/* [AI] Text logo wordmark */
 .nav-logo-link {
   display: inline-flex; align-items: center; flex-shrink: 0; text-decoration: none;
 }
-.nav-logo-img {
-  height: 52px; width: auto; object-fit: contain; display: block;
+.nav-wordmark {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.2vw, 1.35rem);
+  font-weight: 700;
+  color: var(--red);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  white-space: nowrap;
 }
-
-/* Text wordmark fallback (hidden when logo img is used) */
-.nav-wordmark-tw,
-.nav-wordmark-rest { display: none; }
 .nav-links { display: flex; align-items: center; gap: 2rem; }
 .nav-links a {
   font-size: 0.78rem; font-weight: 600; color: var(--text-2);
@@ -611,15 +609,16 @@ input, select, textarea { font-family: inherit; }
 
 /* Footer text wordmark */
 .footer-wordmark {
-  display: inline-flex; align-items: baseline; gap: 0.3rem; margin-bottom: 1.1rem;
+  display: block; margin-bottom: 1.1rem;
 }
-.footer-wordmark-tw {
-  font-family: var(--font-display); font-size: 1.6rem; font-weight: 900;
-  color: var(--red); letter-spacing: -0.02em;
-}
-.footer-wordmark-rest {
-  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em;
-  text-transform: uppercase; color: var(--text-muted);
+.footer-wordmark-text {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  display: block;
 }
 .footer-phone { display: inline-block; margin-top: 0.75rem; font-size: 1rem; font-weight: 700; color: var(--red); transition: color var(--transition); }
 .footer-phone:hover { color: var(--red-hover); }
@@ -779,7 +778,7 @@ input, select, textarea { font-family: inherit; }
   :root { --nav-h: 64px; }
 
   .hamburger { display: flex; }
-  .nav-logo-img { height: 44px; width: 44px; }
+  .nav-wordmark { font-size: 0.95rem; white-space: normal; max-width: 140px; line-height: 1.15; }
   .nav-links {
     position: fixed; top: var(--nav-h); left: 0; right: 0;
     background: #FFFFFF;

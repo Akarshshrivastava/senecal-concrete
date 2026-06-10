@@ -1,5 +1,5 @@
 /* ==========================================================
-   MAIN.JS — Bahler Works LLC
+   MAIN.JS — Coast To Coast Marine
    ========================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -87,7 +87,7 @@ function initSmoothScroll() {
    SCROLL SPY — highlight active nav link
    ---------------------------------------------------------- */
 function initScrollSpy() {
-  const sections = ['services', 'about', 'fleet', 'process', 'contact'].map(id => document.getElementById(id)).filter(Boolean);
+  const sections = ['services', 'about', 'shop', 'reviews', 'contact'].map(id => document.getElementById(id)).filter(Boolean);
   const links    = document.querySelectorAll('.nav-links a[data-section]');
 
   const observer = new IntersectionObserver(
@@ -237,7 +237,7 @@ function initContactForm() {
     }
 
     // Simulate submission (replace with real endpoint)
-    showToast('Your request has been sent! We\'ll be in touch within 1 business day.');
+    showToast('Your service request has been sent! We\'ll call you back shortly.');
     form.reset();
     form.querySelectorAll('input, select, textarea').forEach(f => f.style.borderColor = '');
   });
