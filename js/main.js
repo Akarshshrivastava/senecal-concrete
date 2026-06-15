@@ -1,5 +1,5 @@
 /* ==========================================================
-   MAIN.JS — Coast To Coast Marine
+   MAIN.JS — Senecal Concrete Designs
    ========================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -11,6 +11,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initGalleryLightbox();
   initGalleryToggle();
   initContactForm();
+  initBASlider('baSlider1', 'baAfter1', 'baHandle1');
+  initBASlider('baSlider2', 'baAfter2', 'baHandle2');
 });
 
 /* ----------------------------------------------------------
@@ -87,7 +89,7 @@ function initSmoothScroll() {
    SCROLL SPY — highlight active nav link
    ---------------------------------------------------------- */
 function initScrollSpy() {
-  const sections = ['services', 'about', 'shop', 'reviews', 'contact'].map(id => document.getElementById(id)).filter(Boolean);
+  const sections = ['services', 'about', 'before-after', 'portfolio', 'process', 'contact'].map(id => document.getElementById(id)).filter(Boolean);
   const links    = document.querySelectorAll('.nav-links a[data-section]');
 
   const observer = new IntersectionObserver(
@@ -237,7 +239,7 @@ function initContactForm() {
     }
 
     // Simulate submission (replace with real endpoint)
-    showToast('Your service request has been sent! We\'ll call you back shortly.');
+    showToast('Your estimate request has been sent! Gary will call you back shortly.');
     form.reset();
     form.querySelectorAll('input, select, textarea').forEach(f => f.style.borderColor = '');
   });
